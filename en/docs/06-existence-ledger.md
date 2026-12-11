@@ -64,6 +64,14 @@ This ledger only records accounts whose **public presence has been erased**: a 4
 
 ## Profiles
 
+### zkd27712306
+- **Approximate Time**: November 2025 (provided by the submitter; exact date not provided).
+- **Symptoms / Recovery Status**: Not collected by the Issue form; not provided by the submitter.
+- **Message** (translated): Suspended accounts can also bypass SMS verification via the [GitHub Support account recovery page](https://support.github.com/contact/account-recovery).
+- **Source**: [Issue #11](https://github.com/Chi-Shan0707/github-unflag-playbook-cn/issues/11) (submitted on December 11, 2026, with consent to public recording and acknowledgment of the right to request deletion).
+
+> Included at the submitter's explicit request for an Existence Ledger entry. The SMS verification statement is the submitter's message; its applicability and effectiveness have not been independently verified.
+
 ### anonymous99-Rise
 - **Date Discovered**: August 2026
 - **Symptoms**: GitHub Actions disabled. Triggered risk control after migrating 179 repositories from a cancelled account.
