@@ -43,6 +43,8 @@ languages:
             url: /cases/rennsax/
           - label: yanli-nyan
             url: /cases/yanli-nyan/
+          - label: zkd27712306
+            url: /cases/zkd27712306/
   en:
     home_url: /en/
     home_label: English
@@ -81,3 +83,5 @@ languages:
             url: /cases/rennsax/
           - label: yanli-nyan (中文)
             url: /cases/yanli-nyan/
+          - label: zkd27712306 (中文)
+            url: /cases/zkd27712306/

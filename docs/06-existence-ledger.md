@@ -64,14 +64,6 @@ title: 存在档案
 
 ## 档案
 
-### zkd27712306
-- **大概时间**：2025 年 11 月（当事人填写，未提供具体日期）
-- **症状 / 恢复状态**：Issue 表单未收集，当事人未填写。
-- **留言**：被封禁的号也可以绕过 SMS 验证：[GitHub Support 账号恢复入口](https://support.github.com/contact/account-recovery)。
-- **来源**：[Issue #11](https://github.com/Chi-Shan0707/github-unflag-playbook-cn/issues/11)（2026 年 12 月 11 日提交，已同意公开记录及随时删除）。
-
-> 按当事人明确的「存在档案」请求收录。以上 SMS 验证说法为当事人留言，尚未独立验证其适用条件或效果。
-
 ### anonymous99-Rise
 - **发现时间**：2026 年 8 月
 - **症状**：GitHub Actions 被完全禁用，原账号注销后大规模迁移 179 个仓库触发风控。

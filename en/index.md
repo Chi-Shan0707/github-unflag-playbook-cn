@@ -65,5 +65,6 @@ description: A practical recovery playbook for GitHub users affected by hidden o
     <a class="recent-row" href="{{ '/cases/AMahiru30/' | relative_url }}"><strong>AMahiru30</strong><span>Account suspended: profile visible, push denied</span><span class="status status--pending">Unrecovered</span></a>
     <a class="recent-row" href="{{ '/cases/rennsax/' | relative_url }}"><strong>rennsax</strong><span>Profile 404, missing contributions, Actions disabled</span><span class="status">Recovered</span></a>
     <a class="recent-row" href="{{ '/cases/yanli-nyan/' | relative_url }}"><strong>yanli-nyan</strong><span>403 sign-out, profile 404, Pages and external login disabled</span><span class="status">Recovered</span></a>
+    <a class="recent-row" href="{{ '/cases/zkd27712306/' | relative_url }}"><strong>zkd27712306</strong><span>Profile 404, Pages, search, and OAuth failures after repeated Actions runs</span><span class="status">Recovered</span></a>
   </div>
 </section>

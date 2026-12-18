@@ -39,6 +39,11 @@ description: 经当事人授权公开的 GitHub 账号 Flag 与恢复经历。
     <p class="case-row__summary">同时操作多个仓库并打包发布 APK 时突发 403 且全端掉线，主页 404、Pages 与外部登录均受限；邮箱接收验证码提交工单后经多次跟进约 22 天恢复。</p>
     <span class="status">已恢复</span>
   </a>
+  <a class="case-row" href="{{ '/cases/zkd27712306/' | relative_url }}">
+    <span class="case-row__person"><strong>zkd27712306</strong><small>中国大陆 · 2026 年 10 月</small></span>
+    <p class="case-row__summary">疑因反复运行 GitHub Actions 测试仓库功能被标记，主页 404、Contributions 消失，Pages、搜索与第三方授权均受限；提交工单后等待约 30 天恢复。</p>
+    <span class="status">已恢复</span>
+  </a>
 </div>
 
 ## 提交案例

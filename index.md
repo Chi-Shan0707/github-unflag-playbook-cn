@@ -65,5 +65,6 @@ description: 面向中国大陆开发者的 GitHub 账号隐藏、限制与恢�
     <a class="recent-row" href="{{ '/cases/AMahiru30/' | relative_url }}"><strong>AMahiru30</strong><span>账号 suspended：主页仍可见但无法推送</span><span class="status status--pending">未恢复</span></a>
     <a class="recent-row" href="{{ '/cases/rennsax/' | relative_url }}"><strong>rennsax</strong><span>主页 404、Contributions 消失、Actions 等全面受限</span><span class="status">已恢复</span></a>
     <a class="recent-row" href="{{ '/cases/yanli-nyan/' | relative_url }}"><strong>yanli-nyan</strong><span>突发 403 掉线，主页 404、Pages 与外部登录受限</span><span class="status">已恢复</span></a>
+    <a class="recent-row" href="{{ '/cases/zkd27712306/' | relative_url }}"><strong>zkd27712306</strong><span>反复运行 Actions 后主页 404，Pages、搜索与第三方授权受限</span><span class="status">已恢复</span></a>
   </div>
 </section>

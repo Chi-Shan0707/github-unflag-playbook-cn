@@ -39,6 +39,11 @@ description: Real GitHub account restriction and recovery stories published with
     <p class="case-row__summary">Hit 403 and forced sign-out while operating multiple repositories and publishing a release APK, with profile 404, Pages, and external login disabled; verified via email and recovered after about 22 days of follow-ups.</p>
     <span class="status">Recovered</span>
   </a>
+  <a class="case-row" href="{{ '/cases/zkd27712306/' | relative_url }}">
+    <span class="case-row__person"><strong>zkd27712306</strong><small>Mainland China · October 2026</small></span>
+    <p class="case-row__summary">Possibly flagged after repeated GitHub Actions test runs, with profile 404, missing contributions, and Pages, search, and OAuth disabled; recovered after about 30 days via Support tickets.</p>
+    <span class="status">Recovered</span>
+  </a>
 </div>
 
 ## Submit a Case
